@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "benchmark-regression-gate",
+  "title": "Benchmark Regression Gate",
+  "summary": "Compare repeated performance measurements to catch regressions using medians and a configurable tolerance.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py comparison.json",
+    "inputs": "Baseline and candidate samples, direction, tolerance and minimum count",
+    "outputs": "Pass/fail gate and median-based regression percentage",
+    "documentation": "README.md",
+    "limitations": "Not a statistical significance test; comparable measurements are required."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "benchmark",
+    "ci",
+    "performance",
+    "python",
+    "regression-testing",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Benchmark",
+    "#Ci",
+    "#Performance",
+    "#Python",
+    "#RegressionTesting",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Compare repeated performance measurements to catch regressions using medians and a configurable tolerance. Inputs: Baseline and candidate samples, direction, tolerance and minimum count. Outputs: Pass/fail gate and median-based regression percentage. Limits: Not a statistical significance test; comparable measurements are required.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

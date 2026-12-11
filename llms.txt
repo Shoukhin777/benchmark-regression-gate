@@ -1,0 +1,28 @@
+# Benchmark Regression Gate
+
+> Compare repeated performance measurements to catch regressions using medians and a configurable tolerance.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Baseline and candidate samples, direction, tolerance and minimum count
+- Outputs: Pass/fail gate and median-based regression percentage
+- Example: `python tool.py comparison.json`
+- Limitations: Not a statistical significance test; comparable measurements are required.
+- Topics: benchmark, ci, performance, python, regression-testing, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.

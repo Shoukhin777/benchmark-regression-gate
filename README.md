@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Compare repeated performance measurements to catch regressions using medians and a configurable tolerance.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Baseline and candidate samples, direction, tolerance and minimum count |
+| Output | Pass/fail gate and median-based regression percentage |
+| Limits | Not a statistical significance test; comparable measurements are required. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py comparison.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Benchmark #Ci #Performance #Python #RegressionTesting #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Compare repeated benchmark samples with a median-based regression threshold and minimum sample-count gate.
 
 ## Usage (Python 3.10+)
